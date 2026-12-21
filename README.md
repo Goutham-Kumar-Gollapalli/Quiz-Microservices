@@ -67,12 +67,16 @@ The checked-in configuration uses the local MySQL user `root` with password `roo
 
 ### Start the backend
 
-Open a terminal for each service and run the Maven wrapper from that service's directory. Start Eureka first, then the question and quiz services, and finally the gateway:
+Open a separate terminal for each service and run its Maven wrapper from that service's directory. Start Eureka first, then the question and quiz services, and finally the gateway:
 
 ```bash
+# Terminal 1
 cd Backend/service-registry && ./mvnw spring-boot:run
+# Terminal 2
 cd Backend/question-service && ./mvnw spring-boot:run
+# Terminal 3
 cd Backend/quiz-service && ./mvnw spring-boot:run
+# Terminal 4
 cd Backend/api-gateway && ./mvnw spring-boot:run
 ```
 
